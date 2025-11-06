@@ -37,3 +37,21 @@ nosetests.xml
 
 # Test data
 access.log
+
+# Go binaries
+squid2radius
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go test files
+*.test
+
+# Go coverage
+*.out
+
+# Go workspace
+go.work
+go.work.sum
